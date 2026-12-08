@@ -1,0 +1,52 @@
+[
+  {
+    "instance_id": "psf__requests-1142",
+    "repo": "psf/requests",
+    "base_commit": "22623bd8c265b78b161542663ee980738441c307"
+  },
+  {
+    "instance_id": "pytest-dev__pytest-5262",
+    "repo": "pytest-dev/pytest",
+    "base_commit": "58e6a09db49f34886ff13f3b7520dd0bcd7063cd"
+  },
+  {
+    "instance_id": "pydata__xarray-4075",
+    "repo": "pydata/xarray",
+    "base_commit": "19b088636eb7d3f65ab7a1046ac672e0689371d8"
+  },
+  {
+    "instance_id": "sympy__sympy-21847",
+    "repo": "sympy/sympy",
+    "base_commit": "d9b18c518d64d0ebe8e35a98c2fb519938b9b151"
+  },
+  {
+    "instance_id": "scikit-learn__scikit-learn-13439",
+    "repo": "scikit-learn/scikit-learn",
+    "base_commit": "a62775e99f2a5ea3d51db7160fad783f6cd8a4c5"
+  },
+  {
+    "instance_id": "psf__requests-1921",
+    "repo": "psf/requests",
+    "base_commit": "3c88e520da24ae6f736929a750876e7654accc3d"
+  },
+  {
+    "instance_id": "pytest-dev__pytest-7571",
+    "repo": "pytest-dev/pytest",
+    "base_commit": "422685d0bdc110547535036c1ff398b5e1c44145"
+  },
+  {
+    "instance_id": "pydata__xarray-6461",
+    "repo": "pydata/xarray",
+    "base_commit": "851dadeb0338403e5021c3fbe80cbc9127ee672d"
+  },
+  {
+    "instance_id": "sympy__sympy-24213",
+    "repo": "sympy/sympy",
+    "base_commit": "e8c22f6eac7314be8d92590bfff92ced79ee03e2"
+  },
+  {
+    "instance_id": "scikit-learn__scikit-learn-25931",
+    "repo": "scikit-learn/scikit-learn",
+    "base_commit": "e3d1f9ac39e4bf0f31430e779acc50fb05fe1b64"
+  }
+]
